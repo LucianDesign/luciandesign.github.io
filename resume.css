@@ -62,3 +62,17 @@
 .resume-header .resume-download:hover{opacity:1;background:#262626;transform:translateY(-2px)}
 .resume-header .resume-download:focus-visible{outline:2px solid #0b0b0b;outline-offset:4px}
 @media(max-width:700px){.resume-header{flex-wrap:wrap}.resume-header .resume-download{margin-left:0;width:100%;justify-content:center;padding:16px 24px;font-size:15px}}
+
+/* Web3 resume (2026-12): summary, company note beside the logo, project groups, languages. */
+.resume-sheet .resume-summary{max-width:640px;margin:14px 0 0;font-size:clamp(13px,1.3cqw,15px);line-height:1.6;color:#141414}
+.resume-header{align-items:flex-start}
+.resume-brand-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
+.resume-sheet .resume-company-note{font-size:clamp(12px,1.15cqw,14px);line-height:1.2;color:#777568;white-space:nowrap}
+.resume-subproject .resume-projects{margin:22px 0 8px}
+.resume-sheet .resume-job ul+.resume-subproject{margin-top:4px}
+.resume-languages dl{margin:0}
+.resume-languages dl>div{display:grid;grid-template-columns:76px 1fr;align-items:baseline;margin:0 0 8px}
+.resume-languages dt{font-size:10px;text-transform:uppercase;color:#878577}
+.resume-languages dd{margin:0;font-size:clamp(12px,1.25cqw,15px)}
+.resume-job>.resume-role-line+ul{margin-top:14px}
+@media(max-width:600px){.resume-brand-heading{flex-wrap:wrap;row-gap:10px}}
